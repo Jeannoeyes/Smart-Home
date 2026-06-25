@@ -1,0 +1,30 @@
+# --- 编译产生的中间文件 ---
+*.o
+*.ko
+*.mod.c
+*.mod.o
+*.order
+*.symvers
+*.cmd
+.*.cmd
+*.tmp_versions
+*.markers
+*.obj
+
+# --- 各种备份和临时文件 ---
+*~
+*.swp
+*.bak
+.DS_Store
+Thumbs.db
+
+# --- 开发环境/IDE 配置 ---
+.vscode/
+.idea/
+.cproject
+.project
+.settings/
+
+# --- 其他 ---
+build/
+bin/
